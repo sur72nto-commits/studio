@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A person learning Quran on a tablet",
+      "imageUrl": "https://images.unsplash.com/photo-1691607596037-5c6597b1d99a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZWFybmluZyUyMHF1cmFufGVufDB8fHx8MTc2NDIxMzc1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "learning quran"
+    },
+    {
+      "id": "course-1",
+      "description": "An open Quran with a floral background",
+      "imageUrl": "https://images.unsplash.com/photo-1597505495109-7fc35bb64d8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvcGVuJTIwcXVyYW58ZW58MHx8fHwxNzY0MTUyNzg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "open quran"
+    },
+    {
+      "id": "course-2",
+      "description": "A person writing Arabic calligraphy",
+      "imageUrl": "https://images.unsplash.com/photo-1718474633160-626720571f22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcmFiaWMlMjBjYWxsaWdyYXBoeXxlbnwwfHx8fDE3NjQxMDI3Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "arabic calligraphy"
+    },
+    {
+      "id": "course-3",
+      "description": "A silhouette of a mosque at sunset",
+      "imageUrl": "https://images.unsplash.com/photo-1665482005978-c343f41a1bbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3NxdWUlMjBzdW5zZXR8ZW58MHx8fHwxNzY0MjEzNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mosque sunset"
+    },
+    {
+      "id": "course-4",
+      "description": "Close-up of prayer beads on a prayer mat",
+      "imageUrl": "https://images.unsplash.com/photo-1762328497845-067f87015751?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcmF5ZXIlMjBiZWFkc3xlbnwwfHx8fDE3NjQyMTM3NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "prayer beads"
+    },
+    {
+      "id": "course-5",
+      "description": "A family reading the Quran together",
+      "imageUrl": "https://images.unsplash.com/photo-1714646793149-189cc073b387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYW1pbHklMjByZWFkaW5nfGVufDB8fHx8MTc2NDA5MTk5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family reading"
+    },
+    {
+      "id": "course-6",
+      "description": "A child learning Arabic letters",
+      "imageUrl": "https://images.unsplash.com/photo-1529390079861-591de354faf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGlsZCUyMGxlYXJuaW5nfGVufDB8fHx8MTc2NDE5MDQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "child learning"
+    },
+    {
+      "id": "teacher-1",
+      "description": "Portrait of a smiling male teacher with a beard",
+      "imageUrl": "https://images.unsplash.com/photo-1557862921-37829c790f19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYWxlJTIwdGVhY2hlcnxlbnwwfHx8fDE3NjQxNzMxMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male teacher"
+    },
+    {
+      "id": "teacher-2",
+      "description": "Portrait of a smiling female teacher wearing a hijab",
+      "imageUrl": "https://images.unsplash.com/photo-1594007737006-a5a42eadc38a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmZW1hbGUlMjB0ZWFjaGVyfGVufDB8fHx8MTc2NDE0MTc5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female teacher"
+    },
+    {
+      "id": "teacher-3",
+      "description": "Portrait of a friendly male teacher in his 30s",
+      "imageUrl": "https://images.unsplash.com/photo-1758525864570-a78364675d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmllbmRseSUyMHRlYWNoZXJ8ZW58MHx8fHwxNzY0MjEzNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "friendly teacher"
+    },
+    {
+      "id": "teacher-4",
+      "description": "Portrait of an experienced senior male teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1758685734463-98672a67dd1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZW5pb3IlMjB0ZWFjaGVyfGVufDB8fHx8MTc2NDIxMzc1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior teacher"
+    },
+    {
+      "id": "teacher-5",
+      "description": "Portrait of a young female teacher in a bright-lit room",
+      "imageUrl": "https://images.unsplash.com/photo-1522134939204-9b9957145632?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx5b3VuZyUyMHRlYWNoZXJ8ZW58MHx8fHwxNzY0MjEzNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young teacher"
+    },
+    {
+      "id": "teacher-6",
+      "description": "Portrait of a warm and welcoming male teacher",
+      "imageUrl": "https://images.unsplash.com/photo-1586252999747-9c4393922b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3ZWxjb21pbmclMjB0ZWFjaGVyfGVufDB8fHx8MTc2NDIxMzc1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "welcoming teacher"
+    }
+  ]
 }
