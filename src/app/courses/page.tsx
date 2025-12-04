@@ -29,6 +29,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-1"),
     category: "Pemula",
     duration: "3 Bulan",
+    slug: "iqro-dasar-mengaji"
   },
   {
     id: "2",
@@ -37,6 +38,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-2"),
     category: "Menengah",
     duration: "4 Bulan",
+    slug: "tahsin-tajwid"
   },
   {
     id: "3",
@@ -45,6 +47,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-3"),
     category: "Lanjutan",
     duration: "6 Bulan",
+    slug: "hafalan-juz-amma"
   },
   {
     id: "4",
@@ -53,6 +56,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-4"),
     category: "Umum",
     duration: "2 Bulan",
+    slug: "fiqih-ibadah"
   },
     {
     id: "5",
@@ -61,6 +65,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-5"),
     category: "Lanjutan",
     duration: "5 Bulan",
+    slug: "tadabbur-quran"
   },
   {
     id: "6",
@@ -69,6 +74,7 @@ const allCourses = [
     image: PlaceHolderImages.find((img) => img.id === "course-6"),
     category: "Anak-anak",
     duration: "Fleksibel",
+    slug: "mengaji-anak"
   },
 ];
 
@@ -138,7 +144,7 @@ export default function CoursesPage() {
               </CardContent>
               <CardFooter>
                 <Button asChild className="w-full">
-                  <Link href={`/courses/${course.id}`}>Lihat Detail</Link>
+                  <Link href={`/courses/${course.slug}`}>Lihat Detail</Link>
                 </Button>
               </CardFooter>
             </Card>
