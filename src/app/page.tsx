@@ -18,24 +18,27 @@ import { BookOpen, Star } from "lucide-react";
 const featuredCourses = [
   {
     id: "1",
-    title: "Iqro' & Dasar Mengaji",
-    description: "Mulai dari nol hingga bisa membaca Al-Qur'an dengan lancar.",
+    title: "Iqra' & Dasar Mengaji",
+    description: "Mulai dari nol hingga bisa membaca Al-Qur'an dengan lancar menggunakan metode Iqra'.",
     image: PlaceHolderImages.find((img) => img.id === "course-1"),
-    category: "Pemula",
+    category: "Kelas Dasar",
+    slug: "iqro-dasar-mengaji"
   },
   {
-    id: "2",
-    title: "Tahsin & Tajwid",
-    description: "Perbaiki dan sempurnakan bacaan Al-Qur'an Anda.",
+    id: "5",
+    title: "Tahsin Lanjutan",
+    description: "Menyempurnakan bacaan dengan penerapan makhraj, sifat, dan hukum tajwid yang lebih kompleks.",
     image: PlaceHolderImages.find((img) => img.id === "course-2"),
-    category: "Menengah",
+    category: "Kelas Menengah",
+    slug: "tahsin-lanjutan"
   },
   {
-    id: "3",
-    title: "Hafalan Juz 'Amma",
-    description: "Panduan menghafal surat-surat pendek dengan mudah.",
+    id: "7",
+    title: "Tahfidz (Menghafal Al-Qur'an)",
+    description: "Program intensif untuk menghafal Al-Qur'an dengan bimbingan dan metode yang efektif.",
     image: PlaceHolderImages.find((img) => img.id === "course-3"),
-    category: "Lanjutan",
+    category: "Kelas Lanjutan",
+    slug: "tahfidz-quran"
   },
 ];
 
@@ -116,7 +119,7 @@ export default function Home() {
                 </CardContent>
                 <CardFooter>
                   <Button asChild className="w-full bg-primary text-primary-foreground">
-                    <Link href={`/courses/${course.id}`}>Pilih Kelas</Link>
+                    <Link href={`/courses/${course.slug}`}>Pilih Kelas</Link>
                   </Button>
                 </CardFooter>
               </Card>

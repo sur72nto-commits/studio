@@ -22,59 +22,107 @@ import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
 
 const allCourses = [
+  // Kelas Dasar
   {
     id: "1",
-    title: "Iqro' & Dasar Mengaji",
-    description: "Mulai dari nol hingga bisa membaca Al-Qur'an dengan lancar.",
+    title: "Iqra' & Dasar Mengaji",
+    description: "Mulai dari nol hingga bisa membaca Al-Qur'an dengan lancar menggunakan metode Iqra'.",
     image: PlaceHolderImages.find((img) => img.id === "course-1"),
-    category: "Pemula",
+    category: "Kelas Dasar",
     duration: "3 Bulan",
-    slug: "iqro-dasar-mengaji"
+    slug: "iqro-dasar-mengaji",
   },
   {
     id: "2",
-    title: "Tahsin & Tajwid",
-    description: "Perbaiki dan sempurnakan bacaan Al-Qur'an Anda.",
+    title: "Tahsin Dasar",
+    description: "Fokus pada perbaikan dasar makhraj dan sifat huruf untuk pemula.",
     image: PlaceHolderImages.find((img) => img.id === "course-2"),
-    category: "Menengah",
-    duration: "4 Bulan",
-    slug: "tahsin-tajwid"
+    category: "Kelas Dasar",
+    duration: "2 Bulan",
+    slug: "tahsin-dasar",
   },
   {
     id: "3",
-    title: "Hafalan Juz 'Amma",
-    description: "Panduan menghafal surat-surat pendek dengan mudah.",
-    image: PlaceHolderImages.find((img) => img.id === "course-3"),
-    category: "Lanjutan",
-    duration: "6 Bulan",
-    slug: "hafalan-juz-amma"
+    title: "Belajar Huruf Hijaiyah Anak",
+    description: "Metode belajar interaktif dan menyenangkan untuk mengenalkan huruf hijaiyah kepada anak-anak.",
+    image: PlaceHolderImages.find((img) => img.id === "course-6"),
+    category: "Kelas Dasar",
+    duration: "Fleksibel",
+    slug: "hijaiyah-anak",
   },
+  // Kelas Menengah
   {
     id: "4",
-    title: "Fiqih Ibadah",
-    description: "Pahami dasar-dasar ibadah sehari-hari sesuai sunnah.",
+    title: "Tajwid Teori",
+    description: "Mendalami teori dan hukum-hukum bacaan Al-Qur'an secara sistematis.",
     image: PlaceHolderImages.find((img) => img.id === "course-4"),
-    category: "Umum",
-    duration: "2 Bulan",
-    slug: "fiqih-ibadah"
+    category: "Kelas Menengah",
+    duration: "4 Bulan",
+    slug: "tajwid-teori",
   },
-    {
+  {
     id: "5",
-    title: "Tadabbur Al-Qur'an",
-    description: "Selami makna dan hikmah di balik ayat-ayat suci.",
-    image: PlaceHolderImages.find((img) => img.id === "course-5"),
-    category: "Lanjutan",
-    duration: "5 Bulan",
-    slug: "tadabbur-quran"
+    title: "Tahsin Lanjutan",
+    description: "Menyempurnakan bacaan dengan penerapan makhraj, sifat, dan hukum tajwid yang lebih kompleks.",
+    image: PlaceHolderImages.find((img) => img.id === "course-2"),
+    category: "Kelas Menengah",
+    duration: "4 Bulan",
+    slug: "tahsin-lanjutan",
   },
   {
     id: "6",
-    title: "Kelas Mengaji Anak",
-    description: "Metode belajar yang menyenangkan untuk anak-anak.",
-    image: PlaceHolderImages.find((img) => img.id === "course-6"),
-    category: "Anak-anak",
-    duration: "Fleksibel",
-    slug: "mengaji-anak"
+    title: "Membaca Al-Qur'an Tartil",
+    description: "Belajar membaca Al-Qur'an dengan irama yang pelan, jelas, dan sesuai kaidah tajwid.",
+    image: PlaceHolderImages.find((img) => img.id === "course-5"),
+    category: "Kelas Menengah",
+    duration: "5 Bulan",
+    slug: "membaca-tartil",
+  },
+  // Kelas Lanjutan
+  {
+    id: "7",
+    title: "Tahfidz (Menghafal Al-Qur'an)",
+    description: "Program intensif untuk menghafal Al-Qur'an dengan bimbingan dan metode yang efektif.",
+    image: PlaceHolderImages.find((img) => img.id === "course-3"),
+    category: "Kelas Lanjutan",
+    duration: "Sesuai Target",
+    slug: "tahfidz-quran",
+  },
+  {
+    id: "8",
+    title: "Tafsir Al-Qur'an",
+    description: "Memahami makna, konteks, dan hikmah yang terkandung di dalam ayat-ayat Al-Qur'an.",
+    image: PlaceHolderImages.find((img) => img.id === "course-5"),
+    category: "Kelas Lanjutan",
+    duration: "6 Bulan",
+    slug: "tafsir-quran",
+  },
+  {
+    id: "9",
+    title: "Fiqih Ibadah",
+    description: "Panduan praktis ibadah sehari-hari berdasarkan Al-Qur'an dan Sunnah.",
+    image: PlaceHolderImages.find((img) => img.id === "course-4"),
+    category: "Kelas Lanjutan",
+    duration: "3 Bulan",
+    slug: "fiqih-ibadah",
+  },
+  {
+    id: "10",
+    title: "Akhlak & Etika Islami",
+    description: "Mempelajari dan meneladani adab serta etika seorang muslim dalam kehidupan.",
+    image: PlaceHolderImages.find((img) => img.id === "teacher-1"),
+    category: "Kelas Lanjutan",
+    duration: "2 Bulan",
+    slug: "akhlak-islami",
+  },
+  {
+    id: "11",
+    title: "Sirah Nabawiyah",
+    description: "Mengkaji perjalanan hidup dan dakwah Rasulullah SAW untuk diambil hikmahnya.",
+    image: PlaceHolderImages.find((img) => img.id === "hero-1"),
+    category: "Kelas Lanjutan",
+    duration: "4 Bulan",
+    slug: "sirah-nabawiyah",
   },
 ];
 
@@ -102,11 +150,9 @@ export default function CoursesPage() {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">Semua Kategori</SelectItem>
-                <SelectItem value="pemula">Pemula</SelectItem>
-                <SelectItem value="menengah">Menengah</SelectItem>
-                <SelectItem value="lanjutan">Lanjutan</SelectItem>
-                <SelectItem value="anak-anak">Anak-anak</SelectItem>
-                <SelectItem value="umum">Umum</SelectItem>
+                <SelectItem value="dasar">Kelas Dasar</SelectItem>
+                <SelectItem value="menengah">Kelas Menengah</SelectItem>
+                <SelectItem value="lanjutan">Kelas Lanjutan</SelectItem>
               </SelectContent>
             </Select>
             <Select>
